@@ -1,0 +1,11 @@
+@font-face{font-family:Readex;src:url(/readex-latin.woff2) format("woff2");font-weight:300 700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#101113;color:#f4f2eb;font:400 18px/1.7 Readex,"Segoe UI",sans-serif}
+main{max-width:640px;padding:12vh 24px 64px;margin-left:max(0px,12vw)}
+.mark{display:inline-block;margin-bottom:56px}
+.mark img{display:block;height:64px}
+h1{margin:0 0 20px;font-size:40px;line-height:1.2;font-weight:600}
+p{margin:0 0 18px}
+a{color:#8fabff;text-underline-offset:4px;overflow-wrap:anywhere}
+footer{margin-top:56px;color:#a3a5ae;font-size:16px}
+:focus-visible{outline:3px solid #547dff;outline-offset:4px}
